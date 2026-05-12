@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp" android:background="#F1F8F4">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="ಹೊಸ ಬ್ಯಾಚ್ ತಯಾರಿ" android:textSize="22sp" android:textStyle="bold"
+        android:textColor="#1D6B4A" android:layout_marginBottom="24dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="ತಳಿ ಆಯ್ಕೆ / Select Breed:" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+
+    <RadioGroup android:id="@+id/rgBreed" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="20dp">
+        <RadioButton android:id="@+id/rbBivoltine" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Bivoltine" android:checked="true" android:textSize="16sp"/>
+        <RadioButton android:id="@+id/rbMultivoltine" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Multivoltine" android:textSize="16sp" android:layout_marginStart="20dp"/>
+    </RadioGroup>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="ಇನ್ಸ್ಟಾರ್ ಹಂತ / Instar Stage:" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+
+    <Spinner android:id="@+id/spinnerInstar" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="32dp"
+        android:entries="@array/instar_stages"/>
+
+    <Button android:id="@+id/btnSave" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="ಸೇವ್ ಮಾಡಿ / Save Batch"
+        android:backgroundTint="#1D9E75"/>
+</LinearLayout>

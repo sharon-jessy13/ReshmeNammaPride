@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F1F8F4">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ಹವಾಮಾನ ದಾಖಲಿಸಿ" android:textSize="20sp" android:textStyle="bold"
+            android:textColor="#1D6B4A" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tvSession" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#888"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Temperature Input -->
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Temperature (°C)" android:layout_marginBottom="16dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etTemperature"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="numberDecimal" android:textSize="18sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Humidity Input -->
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Humidity (%)" android:layout_marginBottom="24dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etHumidity"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="numberDecimal" android:textSize="18sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btnSubmit" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="ದಾಖಲಿಸಿ / Submit"
+            android:backgroundTint="#1D9E75" android:layout_marginBottom="20dp"/>
+
+        <!-- Climate Dial -->
+        <View android:id="@+id/climateDial" android:layout_width="120dp" android:layout_height="120dp"
+            android:layout_gravity="center" android:background="#CCCCCC" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvDialStatus" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="center"
+            android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="20dp"/>
+
+        <!-- AI Advice -->
+        <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="center"
+            android:visibility="gone" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvAdvice" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="16sp" android:lineSpacingExtra="4dp"
+            android:textColor="#1D3A2A" android:background="#E1F5EE" android:padding="16dp"/>
+    </LinearLayout>
+</ScrollView>

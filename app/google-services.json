@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410738654095",
+    "project_id": "reshmenammapride",
+    "storage_bucket": "reshmenammapride.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410738654095:android:df8e5c63594162f948a9fa",
+        "android_client_info": {
+          "package_name": "com.sericulture.reshmenammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh-tzQHdkmbIWczbvCOVRG0bBVt_HslF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
