@@ -9,7 +9,7 @@ object GeminiHelper {
     private const val API_KEY = BuildConfig.GEMINI_API_KEY
 
     private val model = GenerativeModel(
-        modelName = "gemini-2.5-flash",
+        modelName = "gemini-2.0-flash",
         apiKey = API_KEY
     )
 

@@ -110,6 +110,69 @@
                 android:textColor="#888888"
                 android:layout_marginTop="4dp"/>
 
+            <!-- Harvest Countdown Timeline -->
+            <LinearLayout
+                android:id="@+id/countdownCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FEF3C7"
+                android:padding="12dp"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:id="@+id/tvCountdownLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ಕೊಯ್ಲು ಸಮಯ ಎಷ್ಟು ದಿನ ಬಾಕಿ?"
+                    android:textSize="12sp"
+                    android:textColor="#854F0B"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvDaysRemaining"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="18 days to harvest"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#B45309"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Progress Bar -->
+                <ProgressBar
+                    android:id="@+id/harvestProgressBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp"
+                    android:max="28"
+                    android:progress="10"
+                    android:progressTint="#1D9E75"
+                    android:progressBackgroundTint="#D1D5DB"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="4dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Day 1"
+                        android:textSize="10sp"
+                        android:textColor="#888888"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Day 28 🎉"
+                        android:textSize="10sp"
+                        android:textColor="#888888"/>
+                </LinearLayout>
+            </LinearLayout>
+
             <TextView
                 android:id="@+id/tvHarvestAlert"
                 android:layout_width="match_parent"
