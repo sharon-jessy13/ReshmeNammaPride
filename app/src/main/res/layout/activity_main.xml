@@ -10,7 +10,7 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Header -->
+        <!-- Header Row -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -19,6 +19,7 @@
             android:layout_marginBottom="20dp">
 
             <TextView
+                android:id="@+id/tvAppTitle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -33,6 +34,7 @@
                 android:layout_height="wrap_content"
                 android:text="ಕನ್ನಡ"
                 android:textSize="14sp"
+                android:textColor="#FFFFFF"
                 android:backgroundTint="#1D9E75"/>
         </LinearLayout>
 
@@ -55,6 +57,7 @@
                 android:layout_marginBottom="12dp"/>
 
             <TextView
+                android:id="@+id/tvEmptyTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="ಮೊದಲ ಬ್ಯಾಚ್ ಪ್ರಾರಂಭಿಸಿ!"
@@ -64,6 +67,7 @@
                 android:layout_marginBottom="8dp"/>
 
             <TextView
+                android:id="@+id/tvEmptySub"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Start your first batch!"
@@ -110,7 +114,7 @@
                 android:id="@+id/tvHarvestAlert"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="🎉 ಕೊಯ್ಲು ಸಮಯ! Harvest time!"
+                android:text="🎉 ಕೊಯ್ಲು ಸಮಯ! Harvest Time!"
                 android:textSize="14sp"
                 android:textColor="#B45309"
                 android:background="#FEF3C7"
@@ -122,17 +126,20 @@
                 android:id="@+id/btnLogClimate"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="ಹವಾಮಾನ ದಾಖಲಿಸಿ / Log Climate"
+                android:text="ಹವಾಮಾನ ದಾಖಲಿಸಿ / LOG CLIMATE"
+                android:textColor="#FFFFFF"
                 android:layout_marginTop="16dp"
                 android:backgroundTint="#1D9E75"/>
+
         </LinearLayout>
 
-        <!-- Buttons -->
+        <!-- Bottom Buttons -->
         <Button
             android:id="@+id/btnCreateBatch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="+ ಹೊಸ ಬ್ಯಾಚ್ / New Batch"
+            android:text="+ ಹೊಸ ಬ್ಯಾಚ್ / NEW BATCH"
+            android:textColor="#FFFFFF"
             android:layout_marginBottom="8dp"
             android:backgroundTint="#0F6E56"/>
 
@@ -140,7 +147,8 @@
             android:id="@+id/btnHistory"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="ಇತಿಹಾಸ / History"
+            android:text="ಇತಿಹಾಸ / HISTORY"
+            android:textColor="#FFFFFF"
             android:backgroundTint="#888888"/>
 
     </LinearLayout>
